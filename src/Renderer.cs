@@ -149,12 +149,14 @@ namespace AyahWall
                     Foreground = new SolidColorBrush(fg),
                     LineHeight = Math.Max(fs * 0.5, fs * (1 + 0.7 * ls)),
                     LineStackingStrategy = LineStackingStrategy.BlockLineHeight,
+                    Padding = new Thickness(0, fs * 0.22, 0, 0), // headroom for high Quranic marks
                     // In RTL, Left/Right are mirrored: "Right" means visually left.
                     TextAlignment = ta == TextAlignment.Center ? TextAlignment.Center : ta == TextAlignment.Right ? TextAlignment.Left : TextAlignment.Right,
                 };
                 foreach (var a in v.Ayat)
                 {
-                    tb.Inlines.Add(new Run(a.Ar));
+                    // Pause (waqf) marks come with a leading space; attach them to the word like a printed mushaf.
+                    tb.Inlines.Add(new Run(System.Text.RegularExpressions.Regex.Replace(a.Ar, @"\s+([\u06D6-\u06DC])", "$1")));
                     if (range)
                         tb.Inlines.Add(new Run(" ﴿" + Quran.ArabicDigits(a.N) + "﴾ ") { Foreground = new SolidColorBrush(acc), FontSize = fs * 0.72 });
                 }

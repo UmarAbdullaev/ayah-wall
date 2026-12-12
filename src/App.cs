@@ -44,7 +44,7 @@ namespace AyahWall
             if (args.Length >= 2 && args[0] == "--make-icon") { Icons.SaveIco(args[1]); return; }
 
             bool fresh;
-            var mutex = new Mutex(true, "ayah-wall-single", out fresh);
+            var mutex = new Mutex(true, "ayah-wall-single" + (Environment.GetEnvironmentVariable("AYAHWALL_DIR") != null ? "-alt" : ""), out fresh);
             var showEvt = new EventWaitHandle(false, EventResetMode.AutoReset, "ayah-wall-show");
             if (!fresh) { if (!startup) showEvt.Set(); return; }
 

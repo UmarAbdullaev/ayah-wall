@@ -81,7 +81,7 @@ namespace AyahWall
 
     static class Paths
     {
-        public static readonly string Dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ayah-wall");
+        public static readonly string Dir = Environment.GetEnvironmentVariable("AYAHWALL_DIR") ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ayah-wall");
         public static string SettingsFile { get { return Path.Combine(Dir, "settings.json"); } }
         public static string CacheFile { get { return Path.Combine(Dir, "cache.json"); } }
         public static string Fonts { get { return Path.Combine(Dir, "fonts"); } }

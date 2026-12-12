@@ -2,6 +2,16 @@
 
 Puts Quran verses on your Windows wallpaper. The verse sits in a frosted card on top of your current wallpaper, and the card style, position, fonts and sizes are all adjustable.
 
+![Ayah Wall: a verse on the Windows 11 wallpaper](assets/screenshots/wallpaper-simple.jpg)
+
+| Frosted card | Text only, bottom |
+|---|---|
+| ![Frosted card](assets/screenshots/wallpaper-frosted.jpg) | ![Text only at the bottom](assets/screenshots/wallpaper-bottom.jpg) |
+
+| Pick verses | Fonts, sizes, translations |
+|---|---|
+| ![Verse library](assets/screenshots/app-verses.jpg) | ![Text settings](assets/screenshots/app-text.jpg) |
+
 ## Download
 
 Get `AyahWall.exe` from the [latest release](https://github.com/UmarAbdullaev/ayah-wall/releases/latest). It's one file with nothing to install, and it runs on Windows 10 and 11.
