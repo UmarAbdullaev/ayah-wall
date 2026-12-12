@@ -43,3 +43,7 @@ Data (settings, cache, fonts, rendered wallpaper) lives in `%APPDATA%\ayah-wall`
 
 - Quran text and translations: [alquran.cloud](https://alquran.cloud) (Tanzil Quran text). Each translation remains under its publisher's terms.
 - Optional fonts (Amiri, Scheherazade New, Noto Naskh Arabic, Reem Kufi) come from Google Fonts under the SIL Open Font License and are downloaded on request.
+
+## License
+
+[MIT](LICENSE). The code is free to use, change and share. Quran text, translations and fonts keep their own terms (see Credits).
